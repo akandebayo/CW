@@ -1,0 +1,406 @@
+@font-face {
+    font-family: 'Rency';
+    src: url('fonts/Rency-Light.woff2') format('woff2');
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: 'Rency';
+    src: url('fonts/Rency-Regular.woff2') format('woff2');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Rency';
+    src: url('fonts/Rency-Medium.woff2') format('woff2');
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: 'Rency';
+    src: url('fonts/Rency-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+}
+
+/* Apply to everything */
+* {
+    font-family: 'Rency', sans-serif;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.main{
+    width: 100%;
+    min-height: 800px;
+    background-color: #e8ecf1;
+    padding-left: 5.625rem;
+    padding-right: 5.625rem;
+    position:absolute;
+}
+.main img{
+    margin-top: 4.375rem;
+}
+.two{
+    display: flex;
+    margin-top: 6rem;
+    /* background-color: green; */
+    width: 100%;
+    height: 450px;
+}
+.first{
+    width: 50%;
+    height: 100%;
+    /* background-color: red; */
+}
+.first h1{
+    font-size: 2.5rem;
+      color:#0A2E65;
+      font-weight: 600;
+    
+}
+.first h2{
+    font-size: 1.5rem;
+    color: RGBA(10, 46, 101, 0.3);
+    font-weight: 600;
+}
+.first p{
+    font-size: 0.75rem;
+    font-weight: 40;
+    color: rgb(133, 140, 145);
+}
+.first a{
+    text-decoration: none;
+}
+.second{
+    width: 50%;
+    height: 100%;
+    /* background-color: blue; */
+}
+.box{
+    padding-right: 3.5rem;
+    padding-left: 3.5rem;
+    height: 100%;
+    background-color: #fff;
+    border-radius: 10px;
+
+
+}
+.two2{
+    display: flex;
+    padding-top: 3.5rem;
+    /* background-color: green; */
+    width: 100%;
+    height: 40px;
+    justify-content: space-between;
+    position: relative;
+}
+.google{
+    width: 47%;
+    min-height: 40px;
+    background-color: #fff;
+    border-radius: 5px;
+    /* margin-left: 3.125rem; */
+    /* margin-top: 1.875rem; */
+    display: flex;
+    border:1px solid rgb(217, 222, 225) ;
+    border-radius: 5px;
+
+}
+.google img{
+    max-width:22px;
+    min-height: 40px;
+    margin-left: 1.875rem;
+    margin-top: -0.03333rem;
+}
+.google a{
+    font-size: 12px;
+    font-weight: 700 !important;
+    color:#0A2E65 !important;
+    margin-right: 0.33rem;
+    margin-left: 0.33rem;
+    text-decoration: none;
+    padding-top: 8px;
+}
+.apple{
+    width: 47%;
+    min-height: 40px;
+    background-color: #fff;
+    border-radius: 5px;
+    /* margin-left: 3.125rem; */
+    /* margin-top: 1.875rem; */
+    display: flex;
+    border:1px solid rgb(217, 222, 225) ;
+    border-radius: 5px;
+
+}
+.apple img{
+    max-width:22px;
+    min-height: 17px;
+    margin-left: 1.875rem;
+    margin-top: 0.5rem;
+}
+.apple a{
+    font-size: 12px;
+    font-weight: 700 !important;
+    color:#0A2E65 !important;
+    margin-right: 0.33rem;
+    margin-left: 0.33rem;
+    text-decoration: none;
+    padding-top: 8px;
+}
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    /* margin-left: 3.125rem; */
+    margin-top: 1.875rem;
+}
+
+.divider hr {
+    flex: 1;
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 0;
+}
+
+.divider span {
+    color: #888;
+    font-size: 0.875rem;
+    white-space: nowrap;
+}
+
+input{
+    width: 100%;
+    min-height: 50px;
+    border-radius: 5px;
+    border:1px solid rgb(217, 222, 225) ;
+    margin-top: 1.875rem;
+    font-size: 0.8rem;
+    outline: none;
+    padding-left: 0.625rem;
+}
+input::placeholder {
+    color: rgb(125, 142, 151);
+    font-size: 0.875rem;
+    font-weight: 300;
+}
+.input-icon {
+    position: absolute;
+    left: 85%;
+    top: 50.5%;
+    /* transform: translateY(-50%); */
+    width: 15px;
+    height: 15px;
+}
+.forget{
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: #056DFF;
+    text-decoration: none;
+}
+.forget:hover{
+    cursor: pointer;
+}
+.btn{
+    width: 100%;
+    min-height: 40px;
+    background-color: #056DFF;
+    border-radius: 5px;
+    margin-top: 1.875rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: #fff;
+}
+.btn:hover{
+    background-color: #056DFF;
+    color: #fff;
+    transition: 0.3s ease;
+    width:102%;
+    min-height: 42px;
+
+}
+.twins{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1.875rem;
+    width: 50%;
+    margin-left: 50%;
+}
+.chat{
+
+}
+.terms{
+
+}
+.chat p{
+    font-size: 0.75rem;
+    font-weight: 40;
+    color: rgb(133, 140, 145);
+}
+.chat a{
+    text-decoration: none;
+    font-size: 600;
+}
+.terms p{
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: rgb(133, 140, 145);
+    
+}
+.last img{
+    max-width:35px;
+    min-height: 35px;
+    border-radius: 100%;
+    position: fixed;
+    left: 95%;
+    top: 90%;
+
+}
+/*  MEDIUM SCREEN (tablets)  */
+@media screen and (max-width: 992px) {
+    .main {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+
+    .two {
+        height: auto;
+        gap: 2rem;
+    }
+
+    .first h1 {
+        font-size: 2rem;
+    }
+
+    .first h2 {
+        font-size: 1.2rem;
+    }
+
+    .box {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+
+    .google a,
+    .apple a {
+        font-size: 10px;
+    }
+
+    .twins {
+        width: 60%;
+        margin-left: 40%;
+    }
+    .input-icon {
+        left: 82%;
+        top: 41.5%;
+    }
+}
+
+/*  MOBILE SCREEN */
+@media screen and (max-width: 768px) {
+
+    /* MAIN */
+    .main {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        min-height: 100vh;
+    }
+
+    
+    .two {
+        flex-direction: column;
+        height: auto;
+        margin-top: 2rem;
+        background-color: transparent;
+    }
+
+    .first {
+        width: 100%;
+        height: auto;
+        background-color: transparent;
+        padding-bottom: 1.5rem;
+    }
+
+    .first h1 {
+        font-size: 1.8rem;
+    }
+
+    .first h2 {
+        font-size: 1.1rem;
+        margin-top: 0.5rem;
+    }
+
+    .first p {
+        margin-top: 0.5rem;
+    }
+
+   
+    .second {
+        width: 100%;
+        height: auto;
+        background-color: transparent;
+    }
+
+  
+    .box {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+        height: auto;
+        padding-bottom: 2rem;
+    }
+
+    .two2 {
+        flex-direction: column;
+        height: auto;
+        gap: 0.8rem;
+        padding-top: 2rem;
+    }
+
+    .google {
+        width: 100%;
+    }
+
+    .apple {
+        width: 100%;
+    }
+
+    .google a,
+    .apple a {
+        font-size: 12px;
+        padding-top: 10px;
+    }
+
+   
+    input {
+        width: 100%;
+    }
+
+   
+    .twins {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 1.5rem;
+        padding-bottom: 2rem;
+    }
+
+
+    .last img {
+        bottom: 1rem;
+        right: 1rem;
+        max-width: 30px;
+        min-height: 30px;
+    }
+}
+
+
+
+
+
+
