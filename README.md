@@ -1,0 +1,1 @@
+Creating clone pages of the landing,sign up and sign in pages of cowrywise website is the project assigned to us after our completion of LVL 1 Web Development class at SQI ICT. The LVL 1 entails HTML,CSS and Bootstrap classes ,though I researched and added a little bit of JavaScript . There I tried my best ,kindly check it out !
